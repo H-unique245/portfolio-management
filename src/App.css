@@ -1,0 +1,39 @@
+/* Global App Styles */
+#root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1;
+}
+
+/* Smooth transitions */
+* {
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Sidebar Responsive */
+@media (max-width: 768px) {
+  .ml-64 {
+    margin-left: 0 !important;
+  }
+
+  .fixed.left-0 {
+    transform: translateX(-100%);
+  }
+
+  .fixed.left-0.z-50 {
+    z-index: 50;
+  }
+}
+
+/* Utility Classes */
+.shadow-subtle {
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.shadow-medium {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
